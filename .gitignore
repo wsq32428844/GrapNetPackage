@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ChromeDriver
+chromedriver*
+
+# Logs
+logs/
+*.log
+capture.log
+
+# Captures
+captures/
+*.json
+*.txt
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Windows
+Thumbs.db
+
+# macOS
+.DS_Store
